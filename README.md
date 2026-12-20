@@ -107,17 +107,6 @@ Lycorax is an elite software development and cybersecurity firm. Our identity is
 
 </div>
 
----
-
-## 🎨 7. Visual Identity Guidelines | إرشادات الهوية البصرية
-
-| Color | Hex | Meaning |
-|---|---|---|
-| **Primary** | Matte Black `#0A0A0A` | Secrecy, depth, impenetrable security |
-| **Secondary** | Metallic Gold `#D4AF37` | Elite quality, value, premium service |
-| **Accent** | Deep Red `#8B0000` | Vigilance, power, the "red line" of protection |
-
-- **Typography:** Clean, geometric sans-serif fonts (e.g., *Inter*, *Montserrat*, or *Cairo* for Arabic).
 
 ---
 
