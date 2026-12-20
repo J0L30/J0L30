@@ -1,47 +1,25 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">J0L30 GitHub profile banner</title>
-  <desc id="desc">A dark professional banner for AI automation, full-stack engineering, SEO tooling, and product development.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Lycorax Technologies">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#070B18"/>
-      <stop offset="0.48" stop-color="#111827"/>
-      <stop offset="1" stop-color="#0F766E"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#160c0c"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(945 72) rotate(147.2) scale(448 330)">
-      <stop stop-color="#38BDF8" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(246 292) rotate(-25.6) scale(360 280)">
-      <stop stop-color="#A78BFA" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="soft" x="-10%" y="-30%" width="120%" height="160%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.35"/>
-    </filter>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D47A"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
   </defs>
-
-  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="34" fill="url(#glow1)"/>
-  <rect width="1200" height="360" rx="34" fill="url(#glow2)"/>
-
-  <g opacity="0.13">
-    <path d="M0 92H1200M0 164H1200M0 236H1200M0 308H1200" stroke="white"/>
-    <path d="M126 0V360M246 0V360M366 0V360M486 0V360M606 0V360M726 0V360M846 0V360M966 0V360M1086 0V360" stroke="white"/>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="4" fill="#8B0000"/>
+  <rect x="0" y="316" width="1280" height="4" fill="#8B0000"/>
+  <g stroke="#141414" stroke-width="1">
+    <path d="M0 80 H1280 M0 160 H1280 M0 240 H1280"/>
   </g>
-
-  <g filter="url(#soft)">
-    <rect x="72" y="74" width="1056" height="212" rx="28" fill="#0B1120" fill-opacity="0.72" stroke="#93C5FD" stroke-opacity="0.18"/>
-  </g>
-
-  <text x="104" y="145" fill="#E5E7EB" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="1.5">J0L30</text>
-  <text x="104" y="196" fill="#BAE6FD" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="650">AI Automation • Full‑Stack Engineering • SEO Tooling</text>
-  <text x="104" y="238" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19" font-weight="500">Building practical agents, developer tools, CMS automation, and revenue-focused web products.</text>
-
-  <g transform="translate(800 118)">
-    <rect x="0" y="0" width="270" height="104" rx="18" fill="#020617" fill-opacity="0.58" stroke="#67E8F9" stroke-opacity="0.2"/>
-    <circle cx="35" cy="34" r="8" fill="#22C55E"/>
-    <circle cx="62" cy="34" r="8" fill="#F59E0B"/>
-    <circle cx="89" cy="34" r="8" fill="#EF4444"/>
-    <text x="35" y="74" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">build → ship → verify</text>
-  </g>
+  <circle cx="1080" cy="160" r="120" fill="none" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="1080" cy="160" r="82" fill="none" stroke="#8B0000" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="64" y="148" font-family="Montserrat, Inter, Segoe UI, sans-serif" font-size="58" font-weight="800" fill="url(#gold)" letter-spacing="2">LYCORAX TECHNOLOGIES</text>
+  <text x="66" y="196" font-family="Montserrat, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#E8E8E8" letter-spacing="1">We Build with Simplicity. We Protect with Rigor.</text>
+  <text x="66" y="236" font-family="Cairo, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#D4AF37" direction="rtl">نبني ببساطة، ونحمي بصرامة.</text>
+  <text x="64" y="280" font-family="Inter, Segoe UI, sans-serif" font-size="15" fill="#8a8a8a" letter-spacing="3">WOLF · RAVEN · OPEN SOURCE · MIT / BSD</text>
+  <text x="1216" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="64" text-anchor="end" fill="#D4AF37" fill-opacity="0.9">🐺🦅</text>
 </svg>
